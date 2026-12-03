@@ -16,4 +16,4 @@ gunicorn==27.0.1
 # intermediates, stays absent; emSign Root CA - G1 remains present by Mozilla
 # policy. requests 2.34.2 only requires certifi>=2023.5.7, so the upgrade is
 # compatible.
-certifi==2026.10.23
+certifi==2026.11.20
