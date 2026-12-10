@@ -413,7 +413,7 @@ jobs:
 
       - name: Upload Trivy SARIF
         if: always()
-        uses: github/codeql-action/upload-sarif@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4.39.4
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           sarif_file: trivy-results.sarif
           category: trivy-${{ matrix.arch }}
@@ -597,7 +597,7 @@ jobs:
       # never creates (or edits) a GitHub release.
       - name: Create GitHub release
         if: needs.validate.outputs.route == 'numeric'
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           tag_name: v${{ needs.validate.outputs.version }}
           name: privacyIDEA ${{ needs.validate.outputs.version }}
