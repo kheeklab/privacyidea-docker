@@ -7,7 +7,7 @@ ARG PI_VERSION=main
 ARG PI_REQUIREMENTS_REF=
 ARG PI_HOME=/opt/privacyidea
 
-FROM python:3.14-slim@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f AS builder
+FROM python:3.15-slim@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d AS builder
 ARG PI_HOME
 ARG PI_VERSION
 ARG PI_REQUIREMENTS_REF
@@ -45,7 +45,7 @@ RUN set -eux; \
     pip3 install -r /tmp/requirements.txt
 
 
-FROM python:3.14-slim@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f
+FROM python:3.15-slim@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d
 ARG PI_HOME
 LABEL maintainer="Sida Say <sida@kheek.com>"
 ENV PI_SKIP_BOOTSTRAP=false \
